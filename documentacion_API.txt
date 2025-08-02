@@ -1,0 +1,19 @@
+== API Hope Project ==
+
+1. Registro de usuario
+  POST /api/auth/register
+  Body: { nombre, correo, contraseña }
+
+2. Inicio de sesión
+  POST /api/auth/login
+  Body: { correo, contraseña }
+
+3. Ver perfil
+  GET /api/users/:id
+
+4. Crear publicación
+  POST /api/posts/crear
+  Body: { contenido, autor }
+
+5. Ver publicaciones
+  GET /api/posts/
